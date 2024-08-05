@@ -1,1 +1,2 @@
-Поддержать автора всеглда можно тут - [ТЫК](https://mjkey.ru/#donate)
+Поддержать автора всеглда можно тут - [[ТЫК](https://mjkey.ru/#donate)](https://mjkey.ru/#donate)
+You can support the author of vsegld here - [[TYK](https://mjkey.ru/#donate)](https://mjkey.ru/#donate)
