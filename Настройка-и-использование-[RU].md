@@ -10,7 +10,7 @@
 
 ### Способ 2: Портативная версия
 
-1. Перейдите в [Actions](https://github.com/MjKey/DonatonTimer/releases)
+1. Перейдите в [Releases](https://github.com/MjKey/DonatonTimer/releases)
 2. Скачайте `DonatonTimer_v3.0.0_Portable.zip`
 3. Распакуйте в любую папку и запустите
 
